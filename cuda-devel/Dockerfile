@@ -1,4 +1,4 @@
-FROM docker.io/nvidia/cuda:12.8.2-devel-ubuntu24.04@sha256:7fc48a36965c6d0e5c9717dd899b2851cabb2dfef43d95dd12046a2d40bdc90f
+FROM docker.io/nvidia/cuda:13.5.1-devel-ubuntu24.04@sha256:eb219cfc50a7073426a21de46fdd8756394ca71ed115b6a33963536ceb199971
 
 ARG DEBIAN_FRONTEND=noninteractive
 COPY shared/rootfs/ /
