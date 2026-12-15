@@ -32,7 +32,7 @@ jobs:
     uses: ./.github/workflows/_image.yml
     with:
       image_name: vllm
-      tag: "0.34"
+      tag: "0.35"
       dockerfile: vllm/Dockerfile
       probe_script: scripts/probe-vllm.sh
       free_disk: true
