@@ -1,4 +1,4 @@
-FROM docker.io/lmsysorg/sglang:v0.5.23-runtime@sha256:3ce6da3e5ea0fee2dac6a23b528cb294fedd31ca74a55a4511f709c5e01e8652
+FROM docker.io/lmsysorg/sglang:v1.0.0-runtime@sha256:3770a68e212566200004d4f526fc1d518762a59f281e83817b8e1220a61ebec0
 
 ARG DEBIAN_FRONTEND=noninteractive
 COPY shared/rootfs/ /
