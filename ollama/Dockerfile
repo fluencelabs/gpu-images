@@ -1,4 +1,4 @@
-FROM docker.io/ollama/ollama:0.40.18@sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec
+FROM docker.io/ollama/ollama:0.40.26@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5
 
 ARG DEBIAN_FRONTEND=noninteractive
 COPY shared/rootfs/ /
